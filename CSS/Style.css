@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    background: rgb(252, 239, 230);
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 30px;
+}
+
+.logo h1 {
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar a {
+    color: rgb(0, 0, 0);
+    font-size: 25px;
+    font-weight: 500;
+    padding: 0 41px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.food-text h1 {
+
+    color: rgb(47, 33, 30);
+    font-size: 85px;
+    font-weight: 500;
+}
+
+.food-text p {
+    width: 380px;
+
+    color: rgb(156, 137, 127);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.food-text button {
+    border-radius: 40px;
+    background: rgb(202, 101, 44);
+
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 600;
+    padding: 15px 28px;
+}
+
+
+.food {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food img {
+    height: 70vh;
+}
